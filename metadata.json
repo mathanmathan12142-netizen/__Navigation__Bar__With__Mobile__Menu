@@ -1,0 +1,6 @@
+{
+  "name": "Navcraft",
+  "description": "A responsive navigation bar built with semantic HTML, CSS, and JavaScript that adapts smoothly between desktop and mobile screens with an accessible toggle menu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
